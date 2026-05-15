@@ -1,6 +1,6 @@
 # text-game-webui
 
-Web UI shell for [bghira/text-game-engine](https://github.com/bghira/text-game-engine)
+Web UI shell for [faithokonkwor/text-game-engine](https://github.com/faithokonkwor/text-game-engine)
 
 <img width="440" alt="image" src="https://github.com/user-attachments/assets/35358b9d-b064-4322-bd03-2e380b8499d0" />
 
@@ -101,8 +101,9 @@ Web UI shell for [bghira/text-game-engine](https://github.com/bghira/text-game-e
 
 ## Local run
 ```bash
-git clone https://github.com/bghira/text-game-webui
-git clone https://github.com/bghira/text-game-engine
+git clone https://github.com/faithokonkwor/text-game-webui
+git clone https://github.com/faithokonkwor
+/text-game-engine
 cd text-game-webui
 python -m venv .venv
 source .venv/bin/activate
